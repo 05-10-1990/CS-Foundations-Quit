@@ -1,0 +1,14 @@
+Number	=>    Prime Number?
+2	      =>    Yes
+3	      =>    Yes
+5	      =>    Yes
+7	      =>    Yes
+9	      =>    No
+10      => 	  No
+0       =>	  No
+-5	    =>    No
+2.5     =>	  No
+3.5     =>	  No
+10.5    =>	  No
+special characters => No Allowed
+alphabet           => No Allowed
