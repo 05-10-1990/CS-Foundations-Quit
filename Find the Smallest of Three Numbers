@@ -1,0 +1,46 @@
+1. ALL Positve number are allowed
+
+Enter first number: 10
+Enter second number: 5
+Enter third number: 20
+
+Smallest number: 5
+
+2. Positive and negative number 
+
+enter first number : 10
+enter second number : 20
+enter thrid number : -5
+
+Smallest number : -5
+
+3. All Negative Number
+
+Enter first number: -10
+Enter second number: -5
+Enter third number: -20
+
+Smallest number: -20
+
+4. positive and decimal number 
+
+Enter first number: 10
+Enter second number: 4.5
+Enter third number: 6.9
+
+Smallest number: 4.5
+
+5. positive and decimal number and Negative number  
+
+Enter first number: 10
+Enter second number: 4.5
+Enter third number: -6.9
+
+Smallest number: -6.9
+
+6. Zero Allowed 
+
+7. a,b ,c are not Alphabets and Special characters are not Allowed
+
+Alphabets: Not Allowed
+Special characters: Not Allowed
